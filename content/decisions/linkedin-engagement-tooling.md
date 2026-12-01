@@ -2,7 +2,7 @@
 title: LinkedIn engagement tooling, Phase 1 to Phase 2
 description: "Why I migrated topical-engagement discovery off Brave Search onto Interceptor (driving my own Brave session), and the ToS trade-off and resilience guards I'm running it under."
 tags: [decision, tooling, linkedin]
-draft: false
+draft: true
 date: 2026-04-26
 ---
 

@@ -144,6 +144,36 @@ export default defineConfig({
       '/services/knowledge-portals': 'https://yourdesign.co.za/notes/knowledge-graph-vault/',
       '/services/research-graphs': 'https://yourdesign.co.za/notes/living-research-graphs/',
       '/services/agentic-pipelines': 'https://yourdesign.co.za/notes/llms-behind-typed-contracts/',
+
+      // Batch 3, 2026-12-01 (YOU-52). Development work and the duplicates of
+      // yourdesign case studies. Copies kept in
+      // ../yourdesigncoza-marketing/seo-content/source/2026-12-01-devai-batch3/.
+      '/projects/k53-coach': 'https://yourdesign.co.za/work/k53-coach/',
+      '/projects/bakery-ordering-system': 'https://yourdesign.co.za/work/bakery-ordering-system/',
+      '/case-studies/wecoza': 'https://yourdesign.co.za/work/wecoza-crm/',
+      '/projects/wecoza-development': 'https://yourdesign.co.za/work/wecoza-crm/',
+      '/case-studies/jobabroad': 'https://yourdesign.co.za/work/jobabroad/',
+      '/projects/jobabroad-co-za': 'https://yourdesign.co.za/work/jobabroad/',
+      '/case-studies/signaltrace': 'https://yourdesign.co.za/work/signaltrace/',
+      '/projects/signaltrace-site': 'https://yourdesign.co.za/work/signaltrace/',
+      '/case-studies/edenfintech-scanner': 'https://yourdesign.co.za/work/edenfintech-scanner/',
+      '/projects/edenfintech-scanner-python': 'https://yourdesign.co.za/work/edenfintech-scanner/',
+      '/projects/sa-wills-database': 'https://yourdesign.co.za/work/sa-wills-database/',
+      '/case-studies/skills-authorship': 'https://yourdesign.co.za/notes/build-the-harness-not-just-prompts/',
+      '/case-studies': 'https://yourdesign.co.za/work/',
+      '/projects/yt-ts': 'https://yourdesign.co.za/notes/llms-behind-typed-adapters/',
+      '/projects/yourdesign-co-za': 'https://yourdesign.co.za/',
+      '/projects/magic-camera': 'https://yourdesign.co.za/work/',
+      '/skills/wordpress-php-craft': 'https://yourdesign.co.za/services/',
+      '/skills/design-brand': 'https://yourdesign.co.za/work/',
+      '/skills/knowledge-graphs-wiki-systems': 'https://yourdesign.co.za/notes/living-research-graphs/',
+      '/skills/ai-agentic-systems': 'https://yourdesign.co.za/notes/llms-behind-typed-contracts/',
+      '/skills/python-services-data-pipelines': '/skills/quant-engineering',
+      '/about/clients': 'https://yourdesign.co.za/about/',
+      '/about/cover-letter': 'https://yourdesign.co.za/about/',
+      // Unpublished in place (draft: true), not ported: it documents how
+      // prospects are approached, and it is not quant.
+      '/decisions/linkedin-engagement-tooling': 'https://yourdesign.co.za/notes/build-the-harness-not-just-prompts/',
     }),
   ),
   integrations: [
