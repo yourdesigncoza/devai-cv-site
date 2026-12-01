@@ -53,13 +53,13 @@ The directory name `ydcoza`, the shell user `laudes`, and the email alias are NO
 ## Content folders
 
 - `content/index.md`: homepage
-- `content/skills/`: one page per speciality (6 total)
+- `content/skills/`: quant-engineering only since 2026-12-01 (the other five moved to yourdesign or folded into it)
 - `content/projects/`: one page per project
 - `content/decisions/`: cross-cutting architecture stories and positions held
 - `content/playbooks/`: repeatable workflows (adversarial AI review, file-driven planning, etc.)
 - `content/influences/`: medium-neutral influences (video/audio/written)
 - `content/notes/`, `content/open-questions/`: evolving capture
-- `content/about/`: bio, contact, cover letter
+- `content/about/`: bio, contact, trading background, how this site works
 - `docs/plans/`: design docs and implementation plans
 - `docs/marketing/`: cold outreach batches, demo/wiki assets, research-prompt drafts (e.g. `cold-batch-01-commercial-solar.md`). See also `docs/marketing.md`.
 - `docs/linkedin*`: LinkedIn engagement workflow (see below)
