@@ -1,6 +1,6 @@
 ---
 title: John Montgomery, DevAi
-description: "AI-assisted research tools, quant workflows, and custom WordPress, by John Montgomery. 22 years in. Remote from Mossel Bay, founder of EdenFintech."
+description: "Quant research platforms, backtesting and AI-assisted research tools, by John Montgomery, founder of EdenFintech. 22 years in. Remote from Mossel Bay."
 tags: [home]
 draft: false
 ---
@@ -36,44 +36,22 @@ That became [yourdesign.co.za](https://yourdesign.co.za/), and more than 20 year
 
 In many ways [EdenFintech](https://edenfintech.com/) is a return to the beginning: markets, data, research, and code. Only now, the tools are better, the thinking is sharper, and there are 22 years of hard-earned development experience behind it.
 
-## Current availability
+## Get in touch
 
 > [!tip]
-> I'm open to interesting quant, AI, and development work where the problem is messy enough to need real engineering judgement.
+> Quant research, EdenFintech and investor questions: info@devai.co.za. Remote, UTC+2.
 >
-> The work that fits best:
->
-> - Building or improving quant research platforms: data ingestion, backtesting, validation, and honest performance review.
-> - Turning LLM and agent experiments into proper systems with structure, logging, review stages, and fewer black boxes.
-> - Complex web platforms where the data model matters and the project has outgrown simple CMS thinking.
-> - Obsidian / Astro knowledge-base projects for research, OSINT, internal documentation, or public case-study sites.
-> - Research-heavy AI tools that need to turn scattered information into something structured, searchable, and useful.
->
-> Remote, UTC+2. Open to contract, retainer, or lead-developer roles. The [[about/cover-letter|cover letter]] has more, or reach me at info@devai.co.za.
+> Client development work (custom business systems, integrations and web applications) runs through [yourdesign.co.za](https://yourdesign.co.za/).
 
 ## What I do
 
 - [[skills/quant-engineering|Quant Engineering]]: research platforms for screening, scoring, and backtesting; honest evaluation as a first-class output.
-- [[skills/ai-agentic-systems|AI / Agentic Systems]]: LLM calls behind typed adapters, contract-governed review stages, logged and reproducible.
-- [[skills/wordpress-php-craft|WordPress & PHP Craft]]: custom plugins and themes, WooCommerce, and the cases where the schema needs to move beyond `$wpdb`.
-- [[skills/knowledge-graphs-wiki-systems|Knowledge Graphs & Wiki Systems]]: Obsidian + Quartz research wikis, entity taxonomies, graph navigation that does real work.
-- [[skills/python-services-data-pipelines|Python Services & Data Pipelines]]: the connective tissue (ingestion, snapshot hashing, CLI ergonomics, structured logging).
-- [[skills/design-brand|Design & Brand]]: 20+ years of custom front-end work; the visual layer on my own sites and on client brand builds.
+- [[services/quant-platforms|Quant research platforms]]: deterministic screens, scoring you can read as plain arithmetic, and LLM analysis kept behind a type-enforced barrier.
+- [[audiences/investors|For investors]]: research systems where the evidence grade travels with every claim and the downside is ranked first.
 
 ## Currently building
 
 <div class="project-cards">
-
-<div class="project-card">
-<a class="project-card-link" href="projects/edenfintech-scanner-python">
-<span class="project-card-thumb"><img src="projects/edenfintech-scanner-hero.png" alt="" loading="lazy" /></span>
-<span class="project-card-body">
-<span class="project-card-title">edenfintech-scanner-python</span>
-<span class="project-card-desc">A stdlib-only core plus a multi-role LLM review stage behind a typed information barrier.</span>
-<span class="project-card-cta">Read more →</span>
-</span>
-</a>
-</div>
 
 <div class="project-card">
 <a class="project-card-link" href="projects/edenfintech-com">
@@ -87,12 +65,12 @@ In many ways [EdenFintech](https://edenfintech.com/) is a return to the beginnin
 </div>
 
 <div class="project-card">
-<a class="project-card-link" href="projects/wecoza-development">
-<span class="project-card-thumb"><img src="projects/wecoza-hero.png" alt="" loading="lazy" /></span>
+<a class="project-card-link" href="https://yourdesign.co.za/work/edenfintech-scanner/">
+<span class="project-card-thumb"><img src="projects/edenfintech-scanner-hero.png" alt="" loading="lazy" /></span>
 <span class="project-card-body">
-<span class="project-card-title">WeCoza 3.0</span>
-<span class="project-card-desc">Long-running WordPress and Postgres client engagement for a South African adult-education training provider.</span>
-<span class="project-card-cta">Read more →</span>
+<span class="project-card-title">The EdenFintech scanner</span>
+<span class="project-card-desc">A stdlib-only core plus a three-role LLM review stage behind a typed information barrier.</span>
+<span class="project-card-cta">Read the build write-up on yourdesign.co.za ↗</span>
 </span>
 </a>
 </div>
@@ -101,72 +79,11 @@ In many ways [EdenFintech](https://edenfintech.com/) is a return to the beginnin
 
 ## Proof of work
 
-Shipped projects I point to as evidence. Each one is live and built end to end.
+Quant research projects, including the ones that ended in a negative result. Each page says where the work stands.
 
-<div class="project-cards">
-
-<div class="project-card">
-<a class="project-card-link" href="projects/k53-coach">
-<span class="project-card-thumb"><img src="projects/k53-coach-hero.png" alt="" loading="lazy" /></span>
-<span class="project-card-body">
-<span class="project-card-title">K53 Coach</span>
-<span class="project-card-desc">A bilingual PWA for South African learner drivers. Timed mock papers, a coach that answers only from verified passages, and a human sign-off on every question.</span>
-<span class="project-card-cta">Read more →</span>
-</span>
-</a>
-</div>
-
-<div class="project-card">
-<a class="project-card-link" href="projects/bakery-ordering-system">
-<span class="project-card-thumb"><img src="projects/bakery-ordering-system-hero.png" alt="" loading="lazy" /></span>
-<span class="project-card-body">
-<span class="project-card-title">Bloom &amp; Batter cake builder</span>
-<span class="project-card-desc">A cake configurator with live pricing, an AI preview of the design, and PayFast checkout feeding the bakery's order board. Live demo.</span>
-<span class="project-card-cta">Read more →</span>
-</span>
-</a>
-</div>
-
-<div class="project-card">
-<a class="project-card-link" href="projects/jobabroad-co-za">
-<span class="project-card-thumb"><img src="projects/jobabroad-hero.png" alt="" loading="lazy" /></span>
-<span class="project-card-body">
-<span class="project-card-title">jobabroad.co.za</span>
-<span class="project-card-desc">Next.js 16 + Supabase. Members-only pathway guides, semantic search with cited answers, and a paid AI coach.</span>
-<span class="project-card-cta">Read more →</span>
-</span>
-</a>
-</div>
-
-<div class="project-card">
-<a class="project-card-link" href="projects/signaltrace-site">
-<span class="project-card-thumb"><img src="projects/signaltrace-hero.png" alt="" loading="lazy" /></span>
-<span class="project-card-body">
-<span class="project-card-title">SignalTrace</span>
-<span class="project-card-desc">A multi-wiki research site over thirteen OSINT and financial-research wikis. Active at signaltrace.wiki.</span>
-<span class="project-card-cta">Read more →</span>
-</span>
-</a>
-</div>
-
-</div>
-
-## Legacy work
-
-<div class="project-cards">
-
-<div class="project-card">
-<a class="project-card-link" href="projects/yourdesign-co-za">
-<span class="project-card-thumb"><img src="projects/yourdesign-hero.png" alt="" loading="lazy" /></span>
-<span class="project-card-body">
-<span class="project-card-title">yourdesign.co.za</span>
-<span class="project-card-desc">20+ years of freelance WordPress and WooCommerce. The original brand site, kept as a portfolio surface.</span>
-<span class="project-card-cta">Read more →</span>
-</span>
-</a>
-</div>
-
-</div>
+- [[projects/ftr-strategy-backtesting|FTR Strategy Backtester]] (active): three systematic trading strategies on a shared Python metrics spine. Confidence-adjusted expectancy, walk-forward validation, MD5 data snapshots.
+- [[projects/insider-signal-research|Insider Signal Research]] (shelved, with a written postmortem): an in-sample and out-of-sample research programme over 4,143 SEC insider-buy signals. The research platform outlived the conclusion.
+- [[projects/apes-signal|apes-signal]] (archived negative result): a Python port of a TradingView Pine momentum indicator with an iterative ratchet optimiser, tested over 125,000 XAU/USD bars.
 
 ## Wiki sections
 
@@ -184,7 +101,6 @@ More on [[about/how-this-site-works|how the site is put together]].
 
 - [[about/index|About]]
 - [[about/trading|Trading]]
-- [[about/cover-letter|Cover letter]]
-- [[about/clients|Clients & collaborators]]
+- [Development work](https://yourdesign.co.za/) on yourdesign.co.za
 - Email: support@edenfintech.com
 - Phone: +27 079 177 1970

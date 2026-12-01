@@ -10,7 +10,7 @@ status: archived
 > A public showcase of earlier AI side-projects, InvestAI Analyst Platform, a Natural-Language-to-SQL app, a YouTube summariser, and a set of custom ChatGPT GPTs.
 
 **Stack:** Varies per project. Python / Gradio / OpenAI on the NL-to-SQL app; custom GPTs for the ChatGPT ones.
-**Status:** Archived playground. The current work has moved to [[projects/edenfintech-scanner-python|edenfintech-scanner-python]] and [[projects/edenfintech-com|edenfintech.com]].
+**Status:** Archived playground. The current work has moved to [edenfintech-scanner-python](https://yourdesign.co.za/work/edenfintech-scanner/) and [[projects/edenfintech-com|edenfintech.com]].
 **Live:** No longer published. The devai.co.za domain now hosts this wiki.
 
 ## The story
@@ -19,19 +19,14 @@ devai.co.za was labelled "App Playground", a place to show AI side-projects in d
 
 The showcased projects:
 
-- **InvestAI Analyst Platform**: a multi-analyst AI stock analysis tool with MA / Bollinger / MACD / RSI / volume charting. The precursor to [[projects/edenfintech-scanner-python|the scanner]].
+- **InvestAI Analyst Platform**: a multi-analyst AI stock analysis tool with MA / Bollinger / MACD / RSI / volume charting. The precursor to [the scanner](https://yourdesign.co.za/work/edenfintech-scanner/).
 - **Natural-Language-to-SQL app**: Python + Gradio + OpenAI GPT-3.5-turbo querying a Postgres database from English prompts.
-- **YouTube video summariser**: transcript-in, summary-out tool; the lineage that continued into [[projects/yt-ts|yt-ts]].
+- **YouTube video summariser**: transcript-in, summary-out tool; the lineage that continued into [yt-ts](https://yourdesign.co.za/notes/llms-behind-typed-adapters/).
 - **Custom ChatGPT GPTs**: a Content Simplifier and a TradingChartGPT with an ICT-rules rulebook. The TradingChartGPT has a worked XAU/USD 1-hour analysis example dated 31 July 2024.
 
 The inspirations credited on the site, CrewAI, Fabric (ExtractWisdom), PraisonAI, are the visible lineage of the agent-graph thinking that ended up in edenfintech-scanner-python. devai is where I learned enough of the toolchain to build the current scanner.
 
 The site still carries a standing disclaimer: informational/educational purpose only, no reliance for trading decisions.
-
-## What this proves
-
-- [[skills/ai-agentic-systems|AI / Agentic Systems]], earliest public LLM work; CrewAI / Fabric / PraisonAI as formative references; custom GPTs as a second surface.
-- [[skills/design-brand|Design & Brand]], self-branded playground site, positioning as a developer rather than an agency.
 
 ## Decisions worth a deeper read
 

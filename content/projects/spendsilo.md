@@ -50,11 +50,11 @@ Browser shrinks the image → one upload endpoint stores the original and queues
 
 ## What this proves
 
-- [[skills/ai-agentic-systems|AI / Agentic Systems]]: the vision model sits behind a typed extraction contract, `json_schema` on the way out and Zod plus business rules on the way in, with confidence scoring and a no-auto-approve rule. The same discipline as the [[projects/edenfintech-scanner-python|scanner]], applied to OCR.
-- [[skills/design-brand|Design & Brand]]: the PWA shell, the install prompt, camera capture, the offline page, and the review-queue UI.
+- **AI / Agentic Systems**: the vision model sits behind a typed extraction contract, `json_schema` on the way out and Zod plus business rules on the way in, with confidence scoring and a no-auto-approve rule. The same discipline as the [scanner](https://yourdesign.co.za/work/edenfintech-scanner/), applied to OCR.
+- **Design & Brand**: the PWA shell, the install prompt, camera capture, the offline page, and the review-queue UI.
 
 ## Decisions worth a deeper read
 
 - [Why I keep LLMs behind typed adapters](https://yourdesign.co.za/notes/llms-behind-typed-adapters/)
 
-Sibling experiment from the same week: [[projects/magic-camera|Magic Camera]].
+Sibling experiment from the same week: Magic Camera.

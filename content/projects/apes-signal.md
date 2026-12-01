@@ -38,8 +38,7 @@ Pine source → bar-by-bar Python port (`pine_math.py`, `signal.pine`, `evaluate
 
 ## What this proves
 
-- [[skills/quant-engineering|Quant Engineering]], walk-forward logic, profit-factor / Sharpe / max-DD metrics, win-rate × R:R ceiling analysis, honest negative-result reporting.
-- [[skills/python-services-data-pipelines|Python Services & Data Pipelines]], stateful streaming indicator replication, pandas/NumPy 125k-bar pipeline, in-process eval with cached DataFrames.
+- [[skills/quant-engineering|Quant Engineering]], walk-forward logic, profit-factor / Sharpe / max-DD metrics, win-rate × R:R ceiling analysis, honest negative-result reporting. On the Python side: stateful streaming indicator replication, pandas/NumPy 125k-bar pipeline, in-process eval with cached DataFrames.
 
 ## Decisions worth a deeper read
 

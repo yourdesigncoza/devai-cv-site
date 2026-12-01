@@ -13,7 +13,7 @@ I trade **XAUUSD** (gold / US dollar) full-time. Most of the quant and AI work o
 
 [[projects/ftr-strategy-backtesting|FTR Strategy Backtester]] runs three systematic strategy families on a shared metrics spine: supply/demand FTR, order-block + trend filter, opening-range breakout. Confidence-adjusted expectancy, walk-forward validation, no-lookahead higher-timeframe bias, MD5-hashed data snapshots. The research platform is the product; the strategies themselves are commodities.
 
-[[projects/edenfintech-scanner-python|EdenFintech Scanner (Python)]] sits at the other end of the spectrum (fundamentals on US-listed equities, weekly cadence rather than intraday XAU), but the discipline is the same. Hashed snapshots, contract-tested screens, LLM review behind typed information barriers, a written postmortem when things don't work.
+[EdenFintech Scanner (Python)](https://yourdesign.co.za/work/edenfintech-scanner/) sits at the other end of the spectrum (fundamentals on US-listed equities, weekly cadence rather than intraday XAU), but the discipline is the same. Hashed snapshots, contract-tested screens, LLM review behind typed information barriers, a written postmortem when things don't work.
 
 ## Stack
 
@@ -25,4 +25,4 @@ I trade **XAUUSD** (gold / US dollar) full-time. Most of the quant and AI work o
 
 ## What I'll take on
 
-Systematic strategy research, signal pipelines, execution tooling, or a sanity-check on an existing backtest. The fuller picture is on [[skills/quant-engineering|Quant Engineering]]; the [[about/cover-letter|cover letter]] has the longer pitch.
+Systematic strategy research, signal pipelines, execution tooling, or a sanity-check on an existing backtest. The fuller picture is on [[skills/quant-engineering|Quant Engineering]].

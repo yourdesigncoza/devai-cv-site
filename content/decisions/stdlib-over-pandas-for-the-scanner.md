@@ -8,7 +8,7 @@ date: 2026-04-22
 
 ## The position
 
-The core pipeline in [[projects/edenfintech-scanner-python|edenfintech-scanner-python]] is stdlib-only. No pandas, no numpy, no requests. Dependencies are pushed to adapter layers at the edge (LLM providers, HTTP fetchers) where they're contained. The `requirements.txt` file is, literally, a one-line comment saying the core has no deps.
+The core pipeline in [edenfintech-scanner-python](https://yourdesign.co.za/work/edenfintech-scanner/) is stdlib-only. No pandas, no numpy, no requests. Dependencies are pushed to adapter layers at the edge (LLM providers, HTTP fetchers) where they're contained. The `requirements.txt` file is, literally, a one-line comment saying the core has no deps.
 
 ## How I got here
 
@@ -26,6 +26,6 @@ This wouldn't scale. If the scanner's universe grew 10×, or if I needed windowe
 
 ## Where this shows up
 
-- [[projects/edenfintech-scanner-python|edenfintech-scanner-python]], 12k-LOC stdlib-only core; `requirements.txt` is a one-line comment.
+- [edenfintech-scanner-python](https://yourdesign.co.za/work/edenfintech-scanner/), 12k-LOC stdlib-only core; `requirements.txt` is a one-line comment.
 - [[projects/ftr-strategy-backtesting|ftr_strategy_backtesting]], stdlib-only CSV ledger for logged runs, deliberately kept separate from the research stack so it survives deps changing.
-- [[skills/python-services-data-pipelines|Python Services & Data Pipelines]], the broader habit this decision is one example of.
+- [[skills/quant-engineering|Quant Engineering]], the broader habit this decision is one example of.

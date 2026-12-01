@@ -21,7 +21,7 @@ I build research systems for that case. Quant and AI tooling where evidence, tes
 
 ## Why the discipline matters
 
-The hard problem with an LLM reviewer is self-assessment bias. If the same context that contains a score, a probability, and a valuation is handed to the model that is supposed to judge the thesis, it will tend to defend the number it can see. So in the [[case-studies/edenfintech-scanner|EdenFintech scanner]] the reviewer is structurally blind to those numbers. The input it receives is an `EpistemicReviewInput`, a frozen dataclass with an allowlist of fields, and the extractor copies only those fields across. The review function raises a `TypeError` on anything else. The epistemic reviewer cannot see scores, probabilities, or valuations because the type system does not let those fields reach it. That is a barrier in code, not an instruction in a prompt the model can drift past.
+The hard problem with an LLM reviewer is self-assessment bias. If the same context that contains a score, a probability, and a valuation is handed to the model that is supposed to judge the thesis, it will tend to defend the number it can see. So in the [EdenFintech scanner](https://yourdesign.co.za/work/edenfintech-scanner/) the reviewer is structurally blind to those numbers. The input it receives is an `EpistemicReviewInput`, a frozen dataclass with an allowlist of fields, and the extractor copies only those fields across. The review function raises a `TypeError` on anything else. The epistemic reviewer cannot see scores, probabilities, or valuations because the type system does not let those fields reach it. That is a barrier in code, not an instruction in a prompt the model can drift past.
 
 The same conviction shows up in two other places. The convergence rule stops the system when genuinely new findings dry up, rather than letting it pad the analysis with plausible filler, because a smaller honest answer beats a longer invented one. And every model call is logged in full: prompt, schema, and response written to `llm-interactions.md`, so any conclusion can be traced back to exactly what the model was asked and what it said. There is an audit trail behind the output, not a vibe.
 
@@ -31,7 +31,7 @@ The scanner produces per-ticker research and a weekly watchlist. It does not bac
 
 ## Proof
 
-- [[case-studies/edenfintech-scanner|The EdenFintech scanner]]: the full system, with the typed barrier, the multi-role review, the audit trail, and the post-mortems.
+- [The EdenFintech scanner](https://yourdesign.co.za/work/edenfintech-scanner/): how the system is built, with the typed barrier and the multi-role review.
 - [Publishing negative results](https://yourdesign.co.za/notes/publishing-negative-results/): why the failures stay in the record, and what that costs and buys.
 - [[skills/quant-engineering|Quant Engineering]]: the underlying skill, in detail.
 - [The method](https://yourdesign.co.za/notes/living-research-graphs/): how the same epistemic discipline produces research graphs you can trust, with every claim graded and every gap visible.

@@ -38,9 +38,7 @@ SEC EDGAR → Postgres `insider_data` → enrichment (LLM entity resolution, rol
 
 ## What this proves
 
-- [[skills/quant-engineering|Quant Engineering]], signal design, IS/OOS enforcement, grid-search exit optimisation, portfolio-level simulation with exits.
-- [[skills/python-services-data-pipelines|Python Services & Data Pipelines]], SEC ingestion staging, SQLAlchemy engine singleton, `structlog`, pytest, checkpoint-resume fetchers.
-- [[skills/knowledge-graphs-wiki-systems|Knowledge Graphs & Wiki Systems]], agent-team sprint framework with data-discipline rules in each prompt; append-only experiment leaderboard; versioned markdown plans.
+- [[skills/quant-engineering|Quant Engineering]], signal design, IS/OOS enforcement, grid-search exit optimisation, portfolio-level simulation with exits. On the Python side: SEC ingestion staging, SQLAlchemy engine singleton, `structlog`, pytest, checkpoint-resume fetchers.
 
 ## Decisions worth a deeper read
 

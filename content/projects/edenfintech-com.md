@@ -7,7 +7,7 @@ date: 2026-05-06
 status: active
 ---
 
-> The public face of [[projects/edenfintech-scanner-python|edenfintech-scanner-python]], a free weekly research service surfacing 1–3 "insider cluster buy" setups drawn from US SEC Form 4 filings.
+> The public face of [edenfintech-scanner-python](https://yourdesign.co.za/work/edenfintech-scanner/), a free weekly research service surfacing 1 to 3 "insider cluster buy" setups drawn from US SEC Form 4 filings.
 
 ![edenfintech.com landing hero: "People running the company just bought their own stock. Are you paying attention?"](edenfintech-hero.png)
 
@@ -25,7 +25,7 @@ I run the service for free because the proprietary AI models in the scanner do t
 
 ## Architecture in one breath
 
-Marketing site → links to the weekly watchlist output produced by [[projects/edenfintech-scanner-python|edenfintech-scanner-python]] → reader.
+Marketing site → links to the weekly watchlist output produced by [edenfintech-scanner-python](https://yourdesign.co.za/work/edenfintech-scanner/) → reader.
 
 ## Proof points
 
@@ -38,8 +38,6 @@ Marketing site → links to the weekly watchlist output produced by [[projects/e
 ## What this proves
 
 - [[skills/quant-engineering|Quant Engineering]], rules-based, backtested methodology; cluster-buy edge formally defined and documented for the reader.
-- [[skills/design-brand|Design & Brand]], product-site copy, audience framing, narrative structure.
-- [[skills/ai-agentic-systems|AI / Agentic Systems]], "proprietary AI models do the filtering" is the scanner's agent graph in production.
 
 ## Decisions worth a deeper read
 

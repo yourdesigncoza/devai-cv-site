@@ -38,8 +38,7 @@ The repo is young. The git history is a compressed sprint over two days in April
 
 ## What this proves
 
-- [[skills/quant-engineering|Quant Engineering]], confidence-adjusted primary metric, walk-forward as a gate, no-lookahead HTF filtering, explicit overfit flagging.
-- [[skills/python-services-data-pipelines|Python Services & Data Pipelines]], linear data flow, stdlib-only ledger decoupled from research stack, YAML config resolution, CLI ergonomics.
+- [[skills/quant-engineering|Quant Engineering]], confidence-adjusted primary metric, walk-forward as a gate, no-lookahead HTF filtering, explicit overfit flagging. On the Python side: linear data flow, stdlib-only ledger decoupled from research stack, YAML config resolution, CLI ergonomics.
 
 ## Decisions worth a deeper read
 

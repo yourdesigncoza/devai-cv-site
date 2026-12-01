@@ -15,7 +15,7 @@ Most AI research reads well and is often wrong. Ask a model to evaluate a stock 
 
 ## What I build
 
-I build the system around the model so the evidence and the downside are legible, and the judgement stays yours. The proof is the [[case-studies/edenfintech-scanner|EdenFintech scanner]]: a per-ticker research pipeline whose deterministic core has zero third-party runtime dependencies, with 152 tests covering the parts that have to behave the same way every time.
+I build the system around the model so the evidence and the downside are legible, and the judgement stays yours. The proof is the [EdenFintech scanner](https://yourdesign.co.za/work/edenfintech-scanner/): a per-ticker research pipeline whose deterministic core has zero third-party runtime dependencies, with 152 tests covering the parts that have to behave the same way every time.
 
 **Deterministic screens.** Before any model sees a ticker, a two-step screen runs in plain Python: is the company well off its all-time high, understandable, not in secular decline, and capable of doubling, then a second pass on solvency, dilution, revenue growth, return on capital, and valuation. These are rules, not opinions. They run the same way every time, and you can read them and disagree with them.
 
@@ -39,7 +39,7 @@ Return backtesting is a related capability, but it is a separate project, [[proj
 
 ## Proof
 
-The [[case-studies/edenfintech-scanner|EdenFintech scanner]] is the worked example for everything above, with the real numbers and mechanisms. The weekly watchlist it produces runs on [edenfintech.com](https://edenfintech.com).
+The [EdenFintech scanner](https://yourdesign.co.za/work/edenfintech-scanner/) is the worked example for everything above, and shows how it is built. The weekly watchlist it produces runs on [edenfintech.com](https://edenfintech.com).
 
 Publishing negative results is part of the discipline, not an afterthought. When a screen rejects a company or a thesis breaks, that is a finding worth keeping. I write up why in [publishing negative results](https://yourdesign.co.za/notes/publishing-negative-results/).
 

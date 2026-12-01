@@ -56,7 +56,6 @@ Paper trading is the only safe deployment posture for any strategy generated thr
 
 ## Where this shows up
 
-- [[skills/ai-agentic-systems|AI / Agentic Systems]]: the broader question of what LLM tools can and cannot do in production pipelines.
-- [[projects/edenfintech-scanner-python|edenfintech-scanner-python]]: adversarial AI review stages as a first-class component, specifically to avoid conflating "output was generated" with "output is valid."
+- [edenfintech-scanner-python](https://yourdesign.co.za/work/edenfintech-scanner/): adversarial AI review stages as a first-class component, specifically to avoid conflating "output was generated" with "output is valid."
 - [Adversarial AI review playbook](https://yourdesign.co.za/notes/adversarial-ai-review/): the process for putting pressure on AI-generated analysis before treating it as correct.
 - [LLMs behind typed adapters](https://yourdesign.co.za/notes/llms-behind-typed-adapters/): the same instinct applied to architecture, not trading.

@@ -16,11 +16,11 @@ and every entry below goes straight to its new home.
 
 ## Current playbooks
 
-- [Playwright E2E tests for a WordPress plugin](https://yourdesign.co.za/notes/playwright-wordpress/), session caching, destructive-action defence at two layers, shortcode-map as the URL registry. The shape I run against [[projects/wecoza-development|WeCoza 3.0]].
+- [Playwright E2E tests for a WordPress plugin](https://yourdesign.co.za/notes/playwright-wordpress/), session caching, destructive-action defence at two layers, shortcode-map as the URL registry. The shape I run against [WeCoza 3.0](https://yourdesign.co.za/work/wecoza-crm/).
 - [A file-driven planning framework for AI-assisted coding](https://yourdesign.co.za/notes/file-driven-planning/), five phases, each phase writes a file, crash-resumable, mixed-model workflow (Opus → Gemini → Sonnet).
 - [Adversarial review via a second AI model](https://yourdesign.co.za/notes/adversarial-ai-review/), the structured prompt for piping Claude's work to Gemini for a critical pass. Why different-model-family matters.
 - [Translating technical fixes for non-technical clients](https://yourdesign.co.za/notes/client-friendly-translations/), two paragraphs, zero jargon, commit SHA, Trello tag. The template behind 14 months of WeCoza updates.
-- [Building a knowledge-graph research vault](https://yourdesign.co.za/notes/knowledge-graph-vault/), iterative Obsidian-to-Quartz workflow with convergence detection. The shape behind [[projects/signaltrace-site|SignalTrace]] and this CV.
+- [Building a knowledge-graph research vault](https://yourdesign.co.za/notes/knowledge-graph-vault/), iterative Obsidian-to-Quartz workflow with convergence detection. The shape behind [SignalTrace](https://yourdesign.co.za/work/signaltrace/) and this CV.
 
 ## Planned / likely next
 
