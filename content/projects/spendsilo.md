@@ -2,7 +2,7 @@
 title: SpendSilo
 description: "A PWA that scans invoices and receipts and hands them back as validated JSON, with a typed extraction contract and a review queue that never auto-approves."
 tags: [project, pwa, ai, nextjs]
-draft: false
+draft: true
 date: 2026-06-09
 status: archived
 ---
