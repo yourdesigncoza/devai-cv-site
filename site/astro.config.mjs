@@ -164,7 +164,7 @@ export default defineConfig({
       '/projects/yt-ts': 'https://yourdesign.co.za/notes/llms-behind-typed-adapters/',
       '/projects/yourdesign-co-za': 'https://yourdesign.co.za/',
       '/projects/magic-camera': 'https://yourdesign.co.za/work/',
-      '/skills/wordpress-php-craft': 'https://yourdesign.co.za/services/',
+      '/skills/wordpress-php-craft': 'https://yourdesign.co.za/services/wordpress-woocommerce/',
       '/skills/design-brand': 'https://yourdesign.co.za/work/',
       '/skills/knowledge-graphs-wiki-systems': 'https://yourdesign.co.za/notes/living-research-graphs/',
       '/skills/ai-agentic-systems': 'https://yourdesign.co.za/notes/llms-behind-typed-contracts/',
