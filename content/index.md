@@ -90,7 +90,6 @@ Quant research projects, including the ones that ended in a negative result. Eac
 This site is also a working record of how I practice. New pages land in these folders over time:
 
 - [[decisions/|Decisions]]: positions I hold, with the reasoning attached.
-- [[playbooks/|Playbooks]]: repeatable recipes I want to run the same way twice.
 - [[notes/|Notes]]: dated learning log, short-form thinking.
 - [[influences/|Influences]]: videos, podcasts, talks, and writing that have shaped the work.
 - [[open-questions/|Open questions]]: things I'm chewing on but haven't resolved.
