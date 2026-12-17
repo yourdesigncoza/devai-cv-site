@@ -39,7 +39,7 @@ In many ways [EdenFintech](https://edenfintech.com/) is a return to the beginnin
 ## Get in touch
 
 > [!tip]
-> Quant research, EdenFintech and investor questions: info@devai.co.za. Remote, UTC+2.
+> Quant research, EdenFintech and investor questions: support@yourdesign.co.za. Remote, UTC+2.
 >
 > Client development work (custom business systems, integrations and web applications) runs through [yourdesign.co.za](https://yourdesign.co.za/).
 

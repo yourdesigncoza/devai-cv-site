@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, CONTACT_MAILTO } from '../lib/contact';
 import profilePhoto from '../content/about/profile.jpg';
 import edenfintechScannerHero from '../content/projects/edenfintech-scanner-hero.png';
 import edenfintechHero from '../content/projects/edenfintech-hero.png';
@@ -120,7 +121,7 @@ const isExternal = (href: string) => href.startsWith('http');
         <h2 class="mt-4 text-2xl md:text-3xl font-medium [word-spacing:0.1em] text-[#242424]">Get in touch</h2>
         <div class="mt-5 rounded-lg border border-[#e1e2e3] bg-[#fbfbfb] p-5">
           <p class="text-gray-700 leading-relaxed">
-            Quant research, EdenFintech and investor questions: <a href="mailto:info@devai.co.za" class="text-brand-600 hover:underline">info@devai.co.za</a>. Remote, UTC+2.
+            Quant research, EdenFintech and investor questions: <a href={CONTACT_MAILTO} class="text-brand-600 hover:underline">{CONTACT_EMAIL}</a>. Remote, UTC+2.
           </p>
           <p class="mt-4 text-gray-700 leading-relaxed">
             Client development work (custom business systems, integrations and web applications) runs through <a href="https://yourdesign.co.za/" target="_blank" rel="noopener noreferrer" class="text-brand-600 hover:underline">yourdesign.co.za</a>.

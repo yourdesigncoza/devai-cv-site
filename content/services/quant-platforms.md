@@ -47,4 +47,4 @@ The underlying engineering practice is on the [[skills/quant-engineering|quant e
 
 ## Work with me
 
-If you are building research where the evidence and the downside have to hold up, and where a confident wrong answer is worse than an honest "we don't know yet", that is the kind of system I build. [Email me at info@devai.co.za](mailto:info@devai.co.za) and tell me what you are trying to evaluate.
+If you are building research where the evidence and the downside have to hold up, and where a confident wrong answer is worse than an honest "we don't know yet", that is the kind of system I build. [Email me at support@yourdesign.co.za](mailto:support@yourdesign.co.za) and tell me what you are trying to evaluate.

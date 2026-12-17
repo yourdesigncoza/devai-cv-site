@@ -40,4 +40,4 @@ The free weekly watchlist runs on [edenfintech.com](https://edenfintech.com), so
 
 ## Get in touch
 
-If you want research you can audit rather than research you have to trust, [email me at info@devai.co.za](mailto:info@devai.co.za) and tell me what you are trying to understand. You can also read the weekly watchlist at [edenfintech.com](https://edenfintech.com) first.
+If you want research you can audit rather than research you have to trust, [email me at support@yourdesign.co.za](mailto:support@yourdesign.co.za) and tell me what you are trying to understand. You can also read the weekly watchlist at [edenfintech.com](https://edenfintech.com) first.

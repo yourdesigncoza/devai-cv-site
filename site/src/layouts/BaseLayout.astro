@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import ContactPills from '../components/ContactPills.astro';
+import { CONTACT_EMAIL, CONTACT_MAILTO } from '../lib/contact';
 import SpeedInsights from '@vercel/speed-insights/astro';
 
 interface Props {
@@ -220,12 +221,12 @@ const articleSchema = type === 'article'
           <li><a href="/skills" class="block px-3 py-2 rounded-md text-sm font-medium text-[#242424] hover:bg-gray-100 transition-colors">Skills</a></li>
           <li><a href="/projects" class="block px-3 py-2 rounded-md text-sm font-medium text-[#242424] hover:bg-gray-100 transition-colors">Projects</a></li>
           <li><a href="/about" class="block px-3 py-2 rounded-md text-sm font-medium text-[#242424] hover:bg-gray-100 transition-colors">About</a></li>
-          <li><a href="mailto:info@devai.co.za" class="block px-3 py-2 rounded-md text-sm font-medium text-[#242424] hover:bg-gray-100 transition-colors">Contact</a></li>
+          <li><a href={CONTACT_MAILTO} class="block px-3 py-2 rounded-md text-sm font-medium text-[#242424] hover:bg-gray-100 transition-colors">Contact</a></li>
         </ul>
       </nav>
 
       <div class="border-t border-[#e1e2e3] px-6 py-5 space-y-1 text-sm">
-        <a href="mailto:info@devai.co.za" class="block text-gray-700 hover:text-brand-600 transition-colors">info@devai.co.za</a>
+        <a href={CONTACT_MAILTO} class="block text-gray-700 hover:text-brand-600 transition-colors">{CONTACT_EMAIL}</a>
         <a href="tel:+27791771970" class="block text-gray-700 hover:text-brand-600 transition-colors">+27 79 177 1970</a>
       </div>
     </aside>
@@ -530,11 +531,10 @@ const articleSchema = type === 'article'
 
           <div class="md:text-right">
             <div class="space-y-1 text-sm">
-              <a href="mailto:info@devai.co.za" class="block text-gray-700 dark:text-gray-300 hover:text-brand-600 transition-colors">info@devai.co.za</a>
+              <a href={CONTACT_MAILTO} class="block text-gray-700 dark:text-gray-300 hover:text-brand-600 transition-colors">{CONTACT_EMAIL}</a>
               <a href="tel:+27791771970" class="block text-gray-700 dark:text-gray-300 hover:text-brand-600 transition-colors">+27 79 177 1970</a>
             </div>
             <div class="mt-4 space-y-1 text-sm">
-              <a href="https://devai.co.za" target="_blank" rel="noopener noreferrer" class="block text-gray-500 hover:text-brand-600 transition-colors">devai.co.za</a>
               <a href="https://edenfintech.com" class="block text-gray-500 hover:text-brand-600 transition-colors" target="_blank" rel="noopener noreferrer">edenfintech.com</a>
             </div>
           </div>
